@@ -1,0 +1,25 @@
+npm verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+npm info using npm@11.17.0
+npm info using node@v26.4.0
+npm verbose title npm install
+npm verbose argv "install" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\Adiyta maddheshiya\AppData\Local\npm-cache\_logs\2026-06-30T08_41_07_842Z-
+npm verbose logfile C:\Users\Adiyta maddheshiya\AppData\Local\npm-cache\_logs\2026-06-30T08_41_07_842Z-debug-0.log
+npm http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1080ms
+
+up to date, audited 535 packages in 3s
+
+75 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn allow-scripts   esbuild@0.28.1 (postinstall: node install.js)
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+npm verbose cwd C:\Users\Adiyta maddheshiya\Downloads\Kimi_Agent_Pixel-Perfect Responsive Site\app
+npm verbose os Windows_NT 10.0.26200
+npm verbose node v26.4.0
+npm verbose npm  v11.17.0
+npm verbose exit 0
+npm info ok
